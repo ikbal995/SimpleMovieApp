@@ -55,6 +55,7 @@ dependencies {
     implementation(libs.kotlin)
     implementation(libs.hilt.navigation)
     implementation(libs.coil)
+    implementation(libs.timber)
     ksp(libs.hilt.compiler)
 
 
