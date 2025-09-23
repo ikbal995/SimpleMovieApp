@@ -30,12 +30,6 @@ android {
         buildConfigField("String", "TMDB_API_KEY", "\"$tmdbApiKey\"")
     }
 
-    /*defaultConfig {
-        buildConfigField("String", "TMDB_API_KEY", "\"${properties["TMDB_API_KEY"]}\"")
-        val tmdbApiKey: String = project.property("TMDB_API_KEY") as String
-        buildConfigField("String", "TMDB_API_KEY", "\"$tmdbApiKey\"")
-    }*/
-
     buildTypes {
         release {
             isMinifyEnabled = false
