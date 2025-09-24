@@ -9,6 +9,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import timber.log.Timber
 import javax.inject.Inject
 
 @HiltViewModel
@@ -22,7 +23,10 @@ class MovieListViewModel @Inject constructor(
     init {
         viewModelScope.launch {
             val movies = movieListRepository.getNowPlayingMovies(1)
-            movies.collect { _dummyMovieList.value = it }
+            movies.collect {
+                _dummyMovieList.value = it
+                Timber.e("TEST123 viewmodel collecting list")
+            }
         }
     }
 }

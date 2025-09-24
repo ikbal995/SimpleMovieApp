@@ -56,6 +56,7 @@ dependencies {
     implementation(libs.hilt.navigation)
     implementation(libs.coil)
     implementation(libs.timber)
+    implementation(libs.paging.pagination)
     ksp(libs.hilt.compiler)
 
 
